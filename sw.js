@@ -1,5 +1,5 @@
 // Keeps the app working offline once it has been opened; always tries the network first, so updates arrive.
-const CACHE = 'matrix-rain-ar-v1';
+const CACHE = 'matrix-rain-ar-v2';
 const FILES = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png'];
 
 self.addEventListener('install', e => {
