@@ -1,0 +1,15 @@
+{
+  "name": "Matrix Rain AR",
+  "short_name": "Rain AR",
+  "description": "Concept prototype: the Sato Code Matrix Rain pointer over the live camera image.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "portrait",
+  "background_color": "#050a07",
+  "theme_color": "#050a07",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
